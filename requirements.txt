@@ -1,0 +1,9 @@
+openai
+imageio-ffmpeg
+pdfplumber
+python-docx
+python-pptx
+
+# Optional local transcription backends:
+# openai-whisper
+# faster-whisper
